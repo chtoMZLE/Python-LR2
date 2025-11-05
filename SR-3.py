@@ -8,3 +8,5 @@ def fact(n):
 
 print("Введите число: ", end='')
 number = int(input())
+
+print(f'Факториал числа {number} - это {fact(number)}.')
