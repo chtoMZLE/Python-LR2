@@ -24,3 +24,7 @@ words_frequency = {}
 
 for word in cleaned_words:
     words_frequency[word] = words_frequency.get(word, 0) + 1
+
+print('Частота слов в тексте:')
+for word, count in words_frequency.items():
+    print(f"{word} - {count}")
